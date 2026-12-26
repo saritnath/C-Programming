@@ -60,3 +60,22 @@ Future Improvements
 Project: Student Management System
 Language: C
 Category: Console-Based Application
+## Sample Console Output
+
+The following demonstrates the expected interaction with the application:
+
+===== STUDENT MANAGEMENT SYSTEM =====
+
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+
+Enter your choice: 1
+Enter Student ID: 101
+Enter Student Name: Alex
+Enter Marks: 88.5
+
+Student added successfully!
+
+Illustrative output — actual output should be verified by compiling and running the program.
